@@ -1,0 +1,9 @@
+{
+  "name": "clinic-survey",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p public && cp index.html public/index.html"
+  }
+}
